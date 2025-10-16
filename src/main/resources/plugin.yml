@@ -1,0 +1,15 @@
+name: TGWhitelist
+main: com.example.tgwhitelist.TGWhitelistPlugin
+version: ${version}
+author: your-name
+api-version: '1.21'
+description: Whitelist-like plugin that moves non-whitelisted to spectator and blocks chat/commands
+commands:
+  tgwhitelist:
+    description: Manage TGWhitelist
+    usage: /<command> <add|remove|list|reload> [player]
+    permission: tgwhitelist.admin
+permissions:
+  tgwhitelist.admin:
+    description: Allows managing whitelist
+    default: op
