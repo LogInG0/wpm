@@ -1,0 +1,20 @@
+# Players allowed to play normally. Others will be set to SPECTATOR and blocked.
+whitelist: []
+
+# Reminder interval in minutes
+reminderIntervalMinutes: 5
+
+# Reminder message shown to non-whitelisted players
+reminderMessage: "Чтобы попасть на этот сервер, зайдите в наш TG канал."
+
+# Message shown to non-whitelisted player on join
+joinMessage: "Вы не в белом списке. Вы в режиме наблюдателя. Для доступа зайдите в наш TG канал."
+
+# Chat blocked message
+chatBlockedMessage: "Чат недоступен. Вы не в белом списке."
+
+# Command blocked message
+commandBlockedMessage: "Команды недоступны. Вы не в белом списке."
+
+# Broadcast when admin modifies whitelist
+notifyChanges: true
